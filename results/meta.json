@@ -1,0 +1,271 @@
+{
+ "timing": {
+  "load_s": 423.3,
+  "gen:chat:pp0.0": {
+   "requests": 1500,
+   "gen_tokens": 785967,
+   "seconds": 324.7,
+   "tok_per_s": 2420.9
+  },
+  "gen:mt:pp0.0": {
+   "requests": 6000,
+   "gen_tokens": 703992,
+   "seconds": 317.8,
+   "tok_per_s": 2215.5
+  },
+  "gen:mgsm:pp0.0": {
+   "requests": 5500,
+   "gen_tokens": 2324183,
+   "seconds": 928.9,
+   "tok_per_s": 2502.1
+  },
+  "score:chat:pp0.0": {
+   "sequences": 1500,
+   "tokens": 896941,
+   "seconds": 87.3
+  },
+  "score:mt:pp0.0": {
+   "sequences": 6000,
+   "tokens": 1316736,
+   "seconds": 129.4
+  },
+  "score:mgsm:pp0.0": {
+   "sequences": 5500,
+   "tokens": 2983863,
+   "seconds": 289.7
+  },
+  "gen:chat:pp1.5": {
+   "requests": 1500,
+   "gen_tokens": 773057,
+   "seconds": 314.3,
+   "tok_per_s": 2460.0
+  },
+  "gen:mt:pp1.5": {
+   "requests": 6000,
+   "gen_tokens": 700199,
+   "seconds": 320.2,
+   "tok_per_s": 2186.4
+  },
+  "gen:mgsm:pp1.5": {
+   "requests": 5500,
+   "gen_tokens": 2401521,
+   "seconds": 963.1,
+   "tok_per_s": 2493.5
+  },
+  "score:chat:pp1.5": {
+   "sequences": 1500,
+   "tokens": 884031,
+   "seconds": 86.0
+  },
+  "score:mt:pp1.5": {
+   "sequences": 6000,
+   "tokens": 1312943,
+   "seconds": 129.1
+  },
+  "score:mgsm:pp1.5": {
+   "sequences": 5500,
+   "tokens": 3061201,
+   "seconds": 297.4
+  },
+  "gen:chat:pp1.0": {
+   "requests": 1500,
+   "gen_tokens": 771541,
+   "seconds": 313.6,
+   "tok_per_s": 2460.1
+  },
+  "gen:mt:pp1.0": {
+   "requests": 6000,
+   "gen_tokens": 699449,
+   "seconds": 316.0,
+   "tok_per_s": 2213.7
+  },
+  "gen:mgsm:pp1.0": {
+   "requests": 5500,
+   "gen_tokens": 2363983,
+   "seconds": 949.7,
+   "tok_per_s": 2489.1
+  },
+  "score:chat:pp1.0": {
+   "sequences": 1500,
+   "tokens": 882515,
+   "seconds": 85.9
+  },
+  "score:mt:pp1.0": {
+   "sequences": 6000,
+   "tokens": 1312193,
+   "seconds": 129.0
+  },
+  "score:mgsm:pp1.0": {
+   "sequences": 5500,
+   "tokens": 3023663,
+   "seconds": 294.0
+  },
+  "gen:chat:pp0.5": {
+   "requests": 1500,
+   "gen_tokens": 778422,
+   "seconds": 316.6,
+   "tok_per_s": 2458.4
+  },
+  "gen:mt:pp0.5": {
+   "requests": 6000,
+   "gen_tokens": 700209,
+   "seconds": 318.7,
+   "tok_per_s": 2197.1
+  },
+  "gen:mgsm:pp0.5": {
+   "requests": 5500,
+   "gen_tokens": 2343069,
+   "seconds": 941.0,
+   "tok_per_s": 2490.0
+  },
+  "score:chat:pp0.5": {
+   "sequences": 1500,
+   "tokens": 889396,
+   "seconds": 86.5
+  },
+  "score:mt:pp0.5": {
+   "sequences": 6000,
+   "tokens": 1312953,
+   "seconds": 129.0
+  },
+  "score:mgsm:pp0.5": {
+   "sequences": 5500,
+   "tokens": 3002749,
+   "seconds": 291.7
+  },
+  "gen:chat:pp2.0": {
+   "requests": 1500,
+   "gen_tokens": 775036,
+   "seconds": 315.7,
+   "tok_per_s": 2454.8
+  },
+  "gen:mt:pp2.0": {
+   "requests": 6000,
+   "gen_tokens": 699099,
+   "seconds": 315.8,
+   "tok_per_s": 2213.6
+  },
+  "gen:mgsm:pp2.0": {
+   "requests": 5500,
+   "gen_tokens": 2430629,
+   "seconds": 975.0,
+   "tok_per_s": 2493.0
+  },
+  "score:chat:pp2.0": {
+   "sequences": 1500,
+   "tokens": 886010,
+   "seconds": 86.5
+  },
+  "score:mt:pp2.0": {
+   "sequences": 6000,
+   "tokens": 1311843,
+   "seconds": 128.9
+  },
+  "score:mgsm:pp2.0": {
+   "sequences": 5500,
+   "tokens": 3090309,
+   "seconds": 300.1
+  },
+  "gen:chat:lcpp64-pp1.5": {
+   "requests": 1500,
+   "gen_tokens": 777558,
+   "seconds": 331.7,
+   "tok_per_s": 2344.2
+  },
+  "gen:mt:lcpp64-pp1.5": {
+   "requests": 6000,
+   "gen_tokens": 700210,
+   "seconds": 328.7,
+   "tok_per_s": 2130.5
+  },
+  "score:chat:lcpp64-pp1.5": {
+   "sequences": 1500,
+   "tokens": 888532,
+   "seconds": 86.4
+  },
+  "score:mt:lcpp64-pp1.5": {
+   "sequences": 6000,
+   "tokens": 1312954,
+   "seconds": 129.0
+  }
+ },
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "runtime": "vllm 0.34.0",
+ "torch": "2.14.0+cu130",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "seeds": 2,
+ "conditions": {
+  "pp0.0": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 0.0
+  },
+  "pp1.5": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 1.5
+  },
+  "pp1.0": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 1.0
+  },
+  "pp0.5": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 0.5
+  },
+  "pp2.0": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 2.0
+  },
+  "lcpp64-pp1.5": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 0.0,
+   "extra_args": {
+    "sd_presence": 1.5,
+    "sd_last_n": 64,
+    "sd_scope": "context"
+   }
+  }
+ },
+ "args": {
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+  "data": "data",
+  "work": "work",
+  "out": "results",
+  "tasks": "chat,mt,mgsm",
+  "conds": "pp0.0,pp1.5,pp1.0,pp0.5,pp2.0,lcpp64-pp1.5",
+  "stages": "gen,score",
+  "langs": "[]",
+  "limit": "0",
+  "seeds": "2",
+  "max_model_len": "8192",
+  "max_num_seqs": "256",
+  "max_batched_tokens": "8192",
+  "gpu_mem": "0.88",
+  "extra": "None"
+ }
+}

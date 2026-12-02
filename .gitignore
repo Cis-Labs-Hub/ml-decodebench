@@ -1,0 +1,15 @@
+# rebuilt by build_data.py from the pinned sources (data/data_stats.json is tracked)
+data/*.jsonl
+# raw generations and rescoring (large, contain model text); per-reply metrics and the report are tracked
+results/gen/
+results/score/
+results_smoke/
+work/
+work_smoke/
+*.tgz
+*.log
+.venv/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/

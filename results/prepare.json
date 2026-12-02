@@ -1,0 +1,21 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "langs": [],
+ "limit": 0,
+ "rows": {
+  "chat": {
+   "rows": 750,
+   "dropped_too_long": 0
+  },
+  "mt": {
+   "rows": 3000,
+   "dropped_too_long": 0
+  },
+  "mgsm": {
+   "rows": 2750,
+   "dropped_too_long": 0
+  }
+ },
+ "template_tail": " <number>'.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+}
